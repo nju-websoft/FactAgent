@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
+
+# Data, Checkpoints, Logs, Results
+data/
+checkpoints/
+logs/
+retriever_logs/
+results/
+wandb/
+*.parquet
+*.jsonl
+*.log
+*.index
